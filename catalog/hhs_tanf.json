@@ -1,0 +1,655 @@
+{
+  "files": [
+    {
+      "id": "hhs_tanf_2006_tanf",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2006,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2006_15months_tan.xls",
+      "path": "data/hhs/tanf/2006/2006_15months_tan.xls"
+    },
+    {
+      "id": "hhs_tanf_2006_ssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2006,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2006_15months_ssp.xls",
+      "path": "data/hhs/tanf/2006/2006_15months_ssp.xls"
+    },
+    {
+      "id": "hhs_tanf_2006_tanssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2006,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2006_15months_tanssp.xls",
+      "path": "data/hhs/tanf/2006/2006_15months_tanssp.xls"
+    },
+    {
+      "id": "hhs_tanf_2007_tanf",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2007,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2007_15months_tan.xls",
+      "path": "data/hhs/tanf/2007/2007_15months_tan.xls"
+    },
+    {
+      "id": "hhs_tanf_2007_ssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2007,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2007_15months_ssp.xls",
+      "path": "data/hhs/tanf/2007/2007_15months_ssp.xls"
+    },
+    {
+      "id": "hhs_tanf_2007_tanssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2007,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2007_15months_tanssp.xls",
+      "path": "data/hhs/tanf/2007/2007_15months_tanssp.xls"
+    },
+    {
+      "id": "hhs_tanf_2008_tanf",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2008,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2008_15months_tan.xls",
+      "path": "data/hhs/tanf/2008/2008_15months_tan.xls"
+    },
+    {
+      "id": "hhs_tanf_2008_ssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2008,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2008_15months_ssp.xls",
+      "path": "data/hhs/tanf/2008/2008_15months_ssp.xls"
+    },
+    {
+      "id": "hhs_tanf_2008_tanssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2008,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2008_15months_tanssp.xls",
+      "path": "data/hhs/tanf/2008/2008_15months_tanssp.xls"
+    },
+    {
+      "id": "hhs_tanf_2009_tanf",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2009,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2009_15months_tan.xls",
+      "path": "data/hhs/tanf/2009/2009_15months_tan.xls"
+    },
+    {
+      "id": "hhs_tanf_2009_ssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2009,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2009_15months_ssp.xls",
+      "path": "data/hhs/tanf/2009/2009_15months_ssp.xls"
+    },
+    {
+      "id": "hhs_tanf_2009_tanssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2009,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2009_15months_tanssp.xls",
+      "path": "data/hhs/tanf/2009/2009_15months_tanssp.xls"
+    },
+    {
+      "id": "hhs_tanf_2010_tanf",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2010,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2010_15months_tan.xls",
+      "path": "data/hhs/tanf/2010/2010_15months_tan.xls"
+    },
+    {
+      "id": "hhs_tanf_2010_ssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2010,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2010_15months_ssp.xls",
+      "path": "data/hhs/tanf/2010/2010_15months_ssp.xls"
+    },
+    {
+      "id": "hhs_tanf_2010_tanssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2010,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2010_15months_tanssp.xls",
+      "path": "data/hhs/tanf/2010/2010_15months_tanssp.xls"
+    },
+    {
+      "id": "hhs_tanf_2011_tanf",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2011,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2011_15months_tan_1.xls",
+      "path": "data/hhs/tanf/2011/2011_15months_tan_1.xls"
+    },
+    {
+      "id": "hhs_tanf_2011_ssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2011,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2011_15months_ssp_0.xls",
+      "path": "data/hhs/tanf/2011/2011_15months_ssp_0.xls"
+    },
+    {
+      "id": "hhs_tanf_2011_tanssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2011,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2011_15months_tanssp_0.xls",
+      "path": "data/hhs/tanf/2011/2011_15months_tanssp_0.xls"
+    },
+    {
+      "id": "hhs_tanf_2012_tanf",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2012,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2012_15months_tan.xls",
+      "path": "data/hhs/tanf/2012/2012_15months_tan.xls"
+    },
+    {
+      "id": "hhs_tanf_2012_ssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2012,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2012_15months_ssp.xls",
+      "path": "data/hhs/tanf/2012/2012_15months_ssp.xls"
+    },
+    {
+      "id": "hhs_tanf_2012_tanssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2012,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2012_15months_tanssp.xls",
+      "path": "data/hhs/tanf/2012/2012_15months_tanssp.xls"
+    },
+    {
+      "id": "hhs_tanf_2013_tanf",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2013,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2013_15months_tan.xls",
+      "path": "data/hhs/tanf/2013/2013_15months_tan.xls"
+    },
+    {
+      "id": "hhs_tanf_2013_ssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2013,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2013_15months_ssp.xls",
+      "path": "data/hhs/tanf/2013/2013_15months_ssp.xls"
+    },
+    {
+      "id": "hhs_tanf_2013_tanssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2013,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2013_15months_tanssp.xls",
+      "path": "data/hhs/tanf/2013/2013_15months_tanssp.xls"
+    },
+    {
+      "id": "hhs_tanf_2014_tanf",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2014,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2014_15months_tan.xls",
+      "path": "data/hhs/tanf/2014/2014_15months_tan.xls"
+    },
+    {
+      "id": "hhs_tanf_2014_ssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2014,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2014_15months_ssp.xls",
+      "path": "data/hhs/tanf/2014/2014_15months_ssp.xls"
+    },
+    {
+      "id": "hhs_tanf_2014_tanssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2014,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2014_15months_tanssp.xls",
+      "path": "data/hhs/tanf/2014/2014_15months_tanssp.xls"
+    },
+    {
+      "id": "hhs_tanf_2015_tanf",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2015,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2015_15months_tan.xls",
+      "path": "data/hhs/tanf/2015/2015_15months_tan.xls"
+    },
+    {
+      "id": "hhs_tanf_2015_ssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2015,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2015_15months_ssp.xls",
+      "path": "data/hhs/tanf/2015/2015_15months_ssp.xls"
+    },
+    {
+      "id": "hhs_tanf_2015_tanssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2015,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2015_15months_tanssp.xls",
+      "path": "data/hhs/tanf/2015/2015_15months_tanssp.xls"
+    },
+    {
+      "id": "hhs_tanf_2016_tanf",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2016,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2016_15months_tan.xls",
+      "path": "data/hhs/tanf/2016/2016_15months_tan.xls"
+    },
+    {
+      "id": "hhs_tanf_2016_ssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2016,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2016_15months_ssp.xls",
+      "path": "data/hhs/tanf/2016/2016_15months_ssp.xls"
+    },
+    {
+      "id": "hhs_tanf_2016_tanssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2016,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2016_15months_tanssp_0.xls",
+      "path": "data/hhs/tanf/2016/2016_15months_tanssp_0.xls"
+    },
+    {
+      "id": "hhs_tanf_2017_tanf",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2017,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2017_15months_tan.xlsx",
+      "path": "data/hhs/tanf/2017/2017_15months_tan.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2017_ssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2017,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2017_15months_ssp.xlsx",
+      "path": "data/hhs/tanf/2017/2017_15months_ssp.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2017_tanssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2017,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2017_15months_tanssp.xlsx",
+      "path": "data/hhs/tanf/2017/2017_15months_tanssp.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2018_tanf",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2018,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2018_15months_tan_web_03252019.xlsx",
+      "path": "data/hhs/tanf/2018/2018_15months_tan_web_03252019.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2018_ssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2018,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2018_15months_ssp_web_03252019.xlsx",
+      "path": "data/hhs/tanf/2018/2018_15months_ssp_web_03252019.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2018_tanssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2018,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2018_15months_tanssp_web_03252019.xlsx",
+      "path": "data/hhs/tanf/2018/2018_15months_tanssp_web_03252019.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2019_tanf",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2019,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2019_tanf_caseload.xlsx",
+      "path": "data/hhs/tanf/2019/fy2019_tanf_caseload.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2019_ssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2019,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2019_ssp_caseload.xlsx",
+      "path": "data/hhs/tanf/2019/fy2019_ssp_caseload.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2019_tanssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2019,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2019_tanfssp_caseload.xlsx",
+      "path": "data/hhs/tanf/2019/fy2019_tanfssp_caseload.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2020_tanf",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2020,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2020_tanf_caseload_0.xlsx",
+      "path": "data/hhs/tanf/2020/fy2020_tanf_caseload_0.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2020_ssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2020,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2020__ssp_caseload.xlsx",
+      "path": "data/hhs/tanf/2020/fy2020__ssp_caseload.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2020_tanssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2020,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2020_tanfssp_caseload_0.xlsx",
+      "path": "data/hhs/tanf/2020/fy2020_tanfssp_caseload_0.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2021_tanf",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2021,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2021_tanf_caseload.xlsx",
+      "path": "data/hhs/tanf/2021/fy2021_tanf_caseload.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2021_ssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2021,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2021_ssp_caseload.xlsx",
+      "path": "data/hhs/tanf/2021/fy2021_ssp_caseload.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2021_tanssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2021,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2021_tanfssp_caseload.xlsx",
+      "path": "data/hhs/tanf/2021/fy2021_tanfssp_caseload.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2022_tanf",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2022,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2022_tanf_caseload.xlsx",
+      "path": "data/hhs/tanf/2022/fy2022_tanf_caseload.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2022_ssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2022,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2022_ssp_caseload.xlsx",
+      "path": "data/hhs/tanf/2022/fy2022_ssp_caseload.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2022_tanssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2022,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2022_tanfssp_caseload.xlsx",
+      "path": "data/hhs/tanf/2022/fy2022_tanfssp_caseload.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2023_tanf",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2023,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2023_tanf_caseload.xlsx",
+      "path": "data/hhs/tanf/2023/fy2023_tanf_caseload.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2023_ssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2023,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2023_ssp_caseload.xlsx",
+      "path": "data/hhs/tanf/2023/fy2023_ssp_caseload.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2023_tanssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2023,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2023_tanssp_caseload.xlsx",
+      "path": "data/hhs/tanf/2023/fy2023_tanssp_caseload.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2024_tanf",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2024,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2024-15months-tanf-caseload.xlsx",
+      "path": "data/hhs/tanf/2024/fy2024-15months-tanf-caseload.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2024_ssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2024,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2024-15months-ssp-caseload.xlsx",
+      "path": "data/hhs/tanf/2024/fy2024-15months-ssp-caseload.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2024_tanssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2024,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2024-15months-tanssp-caseload.xlsx",
+      "path": "data/hhs/tanf/2024/fy2024-15months-tanssp-caseload.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2025_tanf",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2025,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2025-tanf-caseload.xlsx",
+      "path": "data/hhs/tanf/2025/fy2025-tanf-caseload.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2025_ssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2025,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2025-ssp-caseload.xlsx",
+      "path": "data/hhs/tanf/2025/fy2025-ssp-caseload.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2025_tanssp",
+      "agency": "HHS",
+      "program": "TANF",
+      "year": 2025,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2025-tanssp-caseload.xlsx",
+      "path": "data/hhs/tanf/2025/fy2025-tanssp-caseload.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2010_financial",
+      "agency": "HHS",
+      "program": "TANF",
+      "dataset": "financial",
+      "year": 2010,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2010_tanf_data_with_states_0.xlsx",
+      "path": "data/hhs/tanf/financial/2010/2010_tanf_data_with_states_0.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2011_financial",
+      "agency": "HHS",
+      "program": "TANF",
+      "dataset": "financial",
+      "year": 2011,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/2011_tanf_data_with_states_0.xlsx",
+      "path": "data/hhs/tanf/financial/2011/2011_tanf_data_with_states_0.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2012_financial",
+      "agency": "HHS",
+      "program": "TANF",
+      "dataset": "financial",
+      "year": 2012,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2012_expenditures.xlsx",
+      "path": "data/hhs/tanf/financial/2012/fy2012_expenditures.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2013_financial",
+      "agency": "HHS",
+      "program": "TANF",
+      "dataset": "financial",
+      "year": 2013,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy_2013_expenditures.xlsx",
+      "path": "data/hhs/tanf/financial/2013/fy_2013_expenditures.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2014_financial",
+      "agency": "HHS",
+      "program": "TANF",
+      "dataset": "financial",
+      "year": 2014,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/tanf_financial_data_fy_2014.xlsx",
+      "path": "data/hhs/tanf/financial/2014/tanf_financial_data_fy_2014.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2015_financial",
+      "agency": "HHS",
+      "program": "TANF",
+      "dataset": "financial",
+      "year": 2015,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/tanf_financial_data_fy_2015_8217.xlsx",
+      "path": "data/hhs/tanf/financial/2015/tanf_financial_data_fy_2015_8217.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2016_financial",
+      "agency": "HHS",
+      "program": "TANF",
+      "dataset": "financial",
+      "year": 2016,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/tanf_financial_data_fy_2016_121817.xlsx",
+      "path": "data/hhs/tanf/financial/2016/tanf_financial_data_fy_2016_121817.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2017_financial",
+      "agency": "HHS",
+      "program": "TANF",
+      "dataset": "financial",
+      "year": 2017,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/tanf_financial_data_fy_2017_12819_values.xlsx",
+      "path": "data/hhs/tanf/financial/2017/tanf_financial_data_fy_2017_12819_values.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2018_financial",
+      "agency": "HHS",
+      "program": "TANF",
+      "dataset": "financial",
+      "year": 2018,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/tanf_financial_data_fy_2018_8719.xlsx",
+      "path": "data/hhs/tanf/financial/2018/tanf_financial_data_fy_2018_8719.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2019_financial",
+      "agency": "HHS",
+      "program": "TANF",
+      "dataset": "financial",
+      "year": 2019,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/tanf_financial_data_fy_2019_91020.xlsx",
+      "path": "data/hhs/tanf/financial/2019/tanf_financial_data_fy_2019_91020.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2020_financial",
+      "agency": "HHS",
+      "program": "TANF",
+      "dataset": "financial",
+      "year": 2020,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2020_tanf_financial_data_table_092221.xlsx",
+      "path": "data/hhs/tanf/financial/2020/fy2020_tanf_financial_data_table_092221.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2021_financial",
+      "agency": "HHS",
+      "program": "TANF",
+      "dataset": "financial",
+      "year": 2021,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2021_tanf_financial_data_table_20221201.xlsx",
+      "path": "data/hhs/tanf/financial/2021/fy2021_tanf_financial_data_table_20221201.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2022_financial",
+      "agency": "HHS",
+      "program": "TANF",
+      "dataset": "financial",
+      "year": 2022,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2022_tanf_and_moe_financial_data_table-final.xlsx",
+      "path": "data/hhs/tanf/financial/2022/fy2022_tanf_and_moe_financial_data_table-final.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2023_financial",
+      "agency": "HHS",
+      "program": "TANF",
+      "dataset": "financial",
+      "year": 2023,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy2023_tanf_and_moe_financial_data_table-final.xlsx",
+      "path": "data/hhs/tanf/financial/2023/fy2023_tanf_and_moe_financial_data_table-final.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2024_financial",
+      "agency": "HHS",
+      "program": "TANF",
+      "dataset": "financial",
+      "year": 2024,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/fy-2024-tanf-moe-financial-data.xlsx",
+      "path": "data/hhs/tanf/financial/2024/fy-2024-tanf-moe-financial-data.xlsx"
+    },
+    {
+      "id": "hhs_tanf_2009_characteristics_appendix",
+      "agency": "HHS",
+      "program": "TANF",
+      "dataset": "characteristics",
+      "year": 2009,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/appendix_2009.xls",
+      "path": "data/hhs/tanf/characteristics/2009/appendix_2009.xls"
+    },
+    {
+      "id": "hhs_tanf_2006_characteristics_pdf",
+      "agency": "HHS",
+      "program": "TANF",
+      "dataset": "characteristics",
+      "year": 2006,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/characteristics2006.pdf",
+      "path": "data/hhs/tanf/characteristics/2006/characteristics2006.pdf"
+    },
+    {
+      "id": "hhs_tanf_2007_characteristics_pdf",
+      "agency": "HHS",
+      "program": "TANF",
+      "dataset": "characteristics",
+      "year": 2007,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/characteristics2007.pdf",
+      "path": "data/hhs/tanf/characteristics/2007/characteristics2007.pdf"
+    },
+    {
+      "id": "hhs_tanf_2008_characteristics_pdf",
+      "agency": "HHS",
+      "program": "TANF",
+      "dataset": "characteristics",
+      "year": 2008,
+      "source_url": "https://acf.gov/sites/default/files/documents/ofa/characteristics2008.pdf",
+      "path": "data/hhs/tanf/characteristics/2008/characteristics2008.pdf"
+    }
+  ]
+}
